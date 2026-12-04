@@ -1,0 +1,21 @@
+# STM32CubeIDE 编译输出
+/Debug/
+/Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.dep
+
+# 临时文件
+*.bak
+*.tmp
+*.log
+*.swp
+*.orig
+</content>
